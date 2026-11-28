@@ -1,15 +1,4 @@
 {
-  "6306918419691815906-2611252305-6": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 66,
-    "messages": "d21;d8;f2000",
-    "terminus": "",
-    "before": "München Hbf|Treuchtlingen",
-    "after": "Nürnberg Hbf",
-    "plannedTime": "2026-11-25T23:49:00.000Z",
-    "loggedDelay": 66
-  },
   "6106442635410950120-2611260507-2": {
     "status": "planmäßig",
     "clt": "",
@@ -475,13 +464,13 @@
   "3107927014339685974-2611282305-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 8,
+    "delay": 0,
     "messages": "d37;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-28T23:49:00.000Z",
-    "loggedDelay": 8
+    "loggedDelay": 0
   },
   "-3268395840705496538-2611291507-2": {
     "status": "planmäßig",
@@ -525,6 +514,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T16:22:00.000Z",
+    "loggedDelay": 0
+  },
+  "-2734995039975038553-2611291704-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-11-29T17:39:00.000Z",
     "loggedDelay": 0
   }
 }
