@@ -1,15 +1,4 @@
 {
-  "-6290496658523110803-2611252340-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "d8;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "München Hbf",
-    "plannedTime": "2026-11-25T22:40:00.000Z",
-    "loggedDelay": 0
-  },
   "-3901580007931980802-2611260500-7": {
     "status": "planmäßig",
     "clt": "",
