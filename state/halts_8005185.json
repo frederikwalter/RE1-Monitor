@@ -288,7 +288,7 @@
   "-1397927430332464786-2611281504-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 105,
+    "delay": 102,
     "messages": "d50;f2000",
     "terminus": "",
     "before": "",
@@ -299,7 +299,7 @@
   "4310905702592483103-2611281707-2": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 101,
+    "delay": 97,
     "messages": "d48;f2000",
     "terminus": "",
     "before": "Nürnberg Hbf",
@@ -310,18 +310,18 @@
   "-2734995039975038553-2611281704-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 16,
+    "delay": 6,
     "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-28T17:39:00.000Z",
-    "loggedDelay": 12
+    "loggedDelay": 6
   },
   "-2293696810884829255-2611281908-2": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 1,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -332,13 +332,13 @@
   "6296899451022645850-2611281904-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 13,
     "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-28T19:40:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 13
   },
   "-2819116478804696918-2611282107-2": {
     "status": "planmäßig",
@@ -448,6 +448,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T10:22:00.000Z",
+    "loggedDelay": 0
+  },
+  "1259468410947182792-2611291103-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-11-29T11:39:00.000Z",
     "loggedDelay": 0
   }
 }

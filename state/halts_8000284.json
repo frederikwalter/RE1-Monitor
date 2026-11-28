@@ -442,18 +442,18 @@
   "1352714577257162431-2611281758-3": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 13,
+    "delay": 40,
     "messages": "d37;d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-28T18:49:00.000Z",
-    "loggedDelay": 13
+    "loggedDelay": 40
   },
   "-1397927430332464786-2611281504-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 103,
+    "delay": 100,
     "messages": "d50;f2000",
     "terminus": "",
     "before": "",
@@ -486,29 +486,29 @@
   "4310905702592483103-2611281707-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 101,
+    "delay": 96,
     "messages": "d48;f2000",
     "terminus": "",
     "before": "",
     "after": "Roth|Ingolstadt Hbf",
     "plannedTime": "2026-11-28T16:07:00.000Z",
-    "loggedDelay": 101
+    "loggedDelay": 96
   },
   "-2734995039975038553-2611281704-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 15,
+    "delay": 6,
     "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-28T17:55:00.000Z",
-    "loggedDelay": 11
+    "loggedDelay": 6
   },
   "-6208140427880646318-2611281808-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 1,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -552,13 +552,13 @@
   "6296899451022645850-2611281904-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 13,
     "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-28T19:56:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 13
   },
   "-277955073194021155-2611282008-1": {
     "status": "gestrichen",
@@ -745,6 +745,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T10:07:00.000Z",
+    "loggedDelay": 0
+  },
+  "1259468410947182792-2611291103-7": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-11-29T11:55:00.000Z",
+    "loggedDelay": 0
+  },
+  "1073334805888498002-2611291208-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-11-29T11:08:00.000Z",
     "loggedDelay": 0
   }
 }
