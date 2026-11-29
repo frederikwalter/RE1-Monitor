@@ -354,7 +354,7 @@
   "5909422659134048484-2611290707-2": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 2,
     "messages": "q82",
     "terminus": "",
     "before": "",
@@ -365,7 +365,7 @@
   "3081247280505181253-2611290703-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 14,
+    "delay": 12,
     "messages": "",
     "terminus": "",
     "before": "",
