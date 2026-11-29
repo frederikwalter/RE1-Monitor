@@ -530,7 +530,7 @@
   "2957887540083220261-2611292104-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 12,
+    "delay": 8,
     "messages": "q82",
     "terminus": "",
     "before": "",
@@ -552,13 +552,13 @@
   "2937539297421099214-2611292305-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 8,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T23:49:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 8
   },
   "-7272995831113849677-2611301048-2": {
     "status": "planmäßig",
