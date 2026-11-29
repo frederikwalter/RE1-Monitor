@@ -519,18 +519,18 @@
   "6296899451022645850-2611291904-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 11,
+    "delay": 6,
     "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T19:40:00.000Z",
-    "loggedDelay": 13
+    "loggedDelay": 6
   },
   "-2819116478804696918-2611292107-2": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 1,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -541,13 +541,13 @@
   "2957887540083220261-2611292104-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 12,
     "messages": "q82",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T21:39:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 12
   },
   "-1023042256064098440-2611292307-2": {
     "status": "planmäßig",
