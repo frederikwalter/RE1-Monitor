@@ -1,15 +1,4 @@
 {
-  "6306918419691815906-2611252305-7": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 64,
-    "messages": "d21;d8;f2000",
-    "terminus": "",
-    "before": "München Hbf|Treuchtlingen|Roth",
-    "after": "",
-    "plannedTime": "2026-11-26T00:05:00.000Z",
-    "loggedDelay": 65
-  },
   "6106442635410950120-2611260507-1": {
     "status": "planmäßig",
     "clt": "",
@@ -630,7 +619,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "q82",
     "terminus": "",
     "before": "",
     "after": "",
@@ -805,13 +794,13 @@
   "3107927014339685974-2611282305-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "d37;f2000",
+    "delay": 49,
+    "messages": "d35;d37;d55;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T00:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 49
   },
   "5439808080795220879-2611291407-3": {
     "status": "planmäßig",
@@ -880,10 +869,10 @@
     "loggedDelay": 0
   },
   "4310905702592483103-2611291707-1": {
-    "status": "planmäßig",
-    "clt": "",
+    "status": "gestrichen",
+    "clt": "2611282130",
     "delay": 0,
-    "messages": "",
+    "messages": "d37",
     "terminus": "",
     "before": "",
     "after": "",
@@ -910,6 +899,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T17:08:00.000Z",
+    "loggedDelay": 0
+  },
+  "-3282248456543454646-2611291758-3": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "f2000",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-11-29T18:49:00.000Z",
+    "loggedDelay": 0
+  },
+  "-2293696810884829255-2611291908-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-11-29T18:08:00.000Z",
     "loggedDelay": 0
   }
 }
