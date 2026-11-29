@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26112617": true,
     "26112618": true,
     "26112619": true,
     "26112620": true,
@@ -89,22 +88,10 @@
     "26113007": true,
     "26113008": true,
     "26113009": true,
-    "26113010": true
+    "26113010": true,
+    "26113011": true
   },
   "stops": {
-    "5088136795344272971-2611261740-1": {
-      "tl": {
-        "c": "RE",
-        "n": "4031",
-        "t": "p"
-      },
-      "dp": {
-        "pt": "2611261740",
-        "pp": "4",
-        "l": "RE1",
-        "ppth": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf"
-      }
-    },
     "4261737417841218390-2611261704-6": {
       "tl": {
         "c": "RE",
@@ -593,6 +580,19 @@
         "pp": "1",
         "l": "RE1",
         "ppth": "Roth|Nürnberg Hbf"
+      }
+    },
+    "4082305979675784231-2611301140-1": {
+      "tl": {
+        "c": "RE",
+        "n": "4019",
+        "t": "p"
+      },
+      "dp": {
+        "pt": "2611301140",
+        "pp": "4",
+        "l": "RE1",
+        "ppth": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf"
       }
     }
   }
