@@ -420,19 +420,19 @@
   "1352714577257162431-2611291504-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 11,
     "messages": "d37",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-29T15:39:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 11
   },
   "7262523588411774200-2611291304-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 12,
-    "messages": "",
+    "delay": 8,
+    "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
