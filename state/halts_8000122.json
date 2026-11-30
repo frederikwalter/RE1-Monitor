@@ -244,13 +244,13 @@
   "8999201779717204412-2611301504-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 65,
+    "delay": 66,
     "messages": "d34;d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-30T15:21:00.000Z",
-    "loggedDelay": 65
+    "loggedDelay": 66
   },
   "5088136795344272971-2611301740-1": {
     "status": "planmäßig",
