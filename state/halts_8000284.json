@@ -948,13 +948,13 @@
   "6306918419691815906-2611302305-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 9,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-01T00:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 9
   },
   "6106442635410950120-2612010507-1": {
     "status": "planmäßig",
