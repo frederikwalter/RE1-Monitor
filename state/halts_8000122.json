@@ -1,15 +1,4 @@
 {
-  "6306918419691815906-2611272300-102": {
-    "status": "zusätzlich",
-    "clt": "",
-    "delay": 38,
-    "messages": "d55;f2000",
-    "terminus": "",
-    "before": "München Hbf|Dachau Bahnhof|Petershausen(Obb)|Paindorf|Reichertshausen(Ilm)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Baar-Ebenhausen|Ingolstadt Hbf",
-    "after": "Weißenburg(Bay)|Georgensgmünd|Roth|Nürnberg Hbf",
-    "plannedTime": "2026-11-27T23:27:00.000Z",
-    "loggedDelay": 38
-  },
   "1643753801811866112-2611300540-1": {
     "status": "planmäßig",
     "clt": "",
@@ -393,6 +382,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-01T16:40:00.000Z",
+    "loggedDelay": 0
+  },
+  "4261737417841218390-2612011704-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-01T17:21:00.000Z",
     "loggedDelay": 0
   }
 }
