@@ -1,15 +1,4 @@
 {
-  "4261737417841218390-2611271704-6": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 21,
-    "messages": "d48",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-11-27T17:21:00.000Z",
-    "loggedDelay": 21
-  },
   "5387343533704894725-2611271940-1": {
     "status": "planmäßig",
     "clt": "",
@@ -255,19 +244,19 @@
   "4261737417841218390-2611301704-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 50,
-    "messages": "d48",
+    "delay": 48,
+    "messages": "d48;q85",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-30T17:21:00.000Z",
-    "loggedDelay": 50
+    "loggedDelay": 48
   },
   "5387343533704894725-2611301940-1": {
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "q85",
     "terminus": "",
     "before": "",
     "after": "",
@@ -277,13 +266,13 @@
   "7347363591020888163-2611301904-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 18,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-11-30T19:22:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 18
   },
   "1050705573957811134-2611302040-1": {
     "status": "planmäßig",
@@ -311,7 +300,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "q85",
     "terminus": "",
     "before": "",
     "after": "",
@@ -333,7 +322,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "f2000",
+    "messages": "f2000;q85",
     "terminus": "",
     "before": "",
     "after": "",
@@ -415,6 +404,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-01T10:40:00.000Z",
+    "loggedDelay": 0
+  },
+  "-7456143198501088009-2612011104-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-01T11:21:00.000Z",
     "loggedDelay": 0
   }
 }
