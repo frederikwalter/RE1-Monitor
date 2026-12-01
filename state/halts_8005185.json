@@ -1,15 +1,4 @@
 {
-  "4310905702592483103-2611281707-2": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "d48;f2000",
-    "terminus": "",
-    "before": "Nürnberg Hbf",
-    "after": "Ingolstadt Hbf",
-    "plannedTime": "2026-11-28T16:22:00.000Z",
-    "loggedDelay": 0
-  },
   "-2734995039975038553-2611281704-6": {
     "status": "planmäßig",
     "clt": "",
@@ -437,6 +426,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-02T04:22:00.000Z",
+    "loggedDelay": 0
+  },
+  "-7272995831113849677-2612021048-2": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-02T10:06:00.000Z",
     "loggedDelay": 0
   }
 }
