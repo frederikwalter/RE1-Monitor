@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26112806": true,
     "26112807": true,
     "26112808": true,
     "26112809": true,
@@ -85,28 +84,10 @@
     "26120120": true,
     "26120121": true,
     "26120122": true,
-    "26120123": true
+    "26120123": true,
+    "26120200": true
   },
   "stops": {
-    "-3901580007931980802-2611280500-7": {
-      "tl": {
-        "c": "RE",
-        "n": "4000",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2611280639",
-        "pp": "2",
-        "l": "RE1",
-        "ppth": "München Hbf|Dachau Bahnhof|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf"
-      },
-      "dp": {
-        "pt": "2611280639",
-        "pp": "2",
-        "l": "RE1",
-        "ppth": "Nürnberg Hbf"
-      }
-    },
     "5909422659134048484-2611280707-2": {
       "tl": {
         "c": "RB",
@@ -163,26 +144,6 @@
         "l": "RE1",
         "ppth": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf"
       }
-    },
-    "-4086564202363758364-2611280500-7": {
-      "tl": {
-        "c": "RE",
-        "n": "39540",
-        "t": "e"
-      },
-      "ar": {
-        "pt": "2611280639",
-        "pp": "2",
-        "l": "RE1",
-        "ppth": "München Hbf|Dachau Bahnhof|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf"
-      },
-      "dp": {
-        "pt": "2611280639",
-        "pp": "2",
-        "l": "RE1",
-        "ppth": "Nürnberg Hbf"
-      },
-      "added": true
     },
     "-2075067507051466625-2611281107-2": {
       "tl": {
@@ -1077,6 +1038,25 @@
       },
       "dp": {
         "pt": "2612012306",
+        "pp": "2",
+        "l": "RE1",
+        "ppth": "Nürnberg Hbf"
+      }
+    },
+    "6306918419691815906-2612012305-6": {
+      "tl": {
+        "c": "RE",
+        "n": "4046",
+        "t": "p"
+      },
+      "ar": {
+        "pt": "2612020049",
+        "pp": "2",
+        "l": "RE1",
+        "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf"
+      },
+      "dp": {
+        "pt": "2612020049",
         "pp": "2",
         "l": "RE1",
         "ppth": "Nürnberg Hbf"
