@@ -1,26 +1,4 @@
 {
-  "-2075067507051466625-2611281107-2": {
-    "status": "gestrichen",
-    "clt": "2611272358",
-    "delay": 0,
-    "messages": "d37;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-11-28T10:22:00.000Z",
-    "loggedDelay": 0
-  },
-  "-561932708992758554-2611281107-2": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 21,
-    "messages": "d37;d48;f2000",
-    "terminus": "",
-    "before": "Nürnberg Hbf",
-    "after": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf",
-    "plannedTime": "2026-11-28T10:22:00.000Z",
-    "loggedDelay": 21
-  },
   "1259468410947182792-2611281103-6": {
     "status": "planmäßig",
     "clt": "",
@@ -464,13 +442,13 @@
   "-7272995831113849677-2612011048-2": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 35,
+    "delay": 28,
     "messages": "d21;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-01T10:06:00.000Z",
-    "loggedDelay": 35
+    "loggedDelay": 28
   },
   "1050705573957811134-2612012040-2": {
     "status": "planmäßig",
@@ -503,6 +481,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-01T23:49:00.000Z",
+    "loggedDelay": 0
+  },
+  "6106442635410950120-2612020507-2": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-02T04:22:00.000Z",
     "loggedDelay": 0
   }
 }
