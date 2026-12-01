@@ -1,15 +1,4 @@
 {
-  "-2819116478804696918-2611282107-2": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 6,
-    "messages": "f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-11-28T20:21:00.000Z",
-    "loggedDelay": 5
-  },
   "2957887540083220261-2611282104-6": {
     "status": "planmäßig",
     "clt": "",
@@ -352,15 +341,15 @@
     "loggedDelay": 28
   },
   "1050705573957811134-2612012040-2": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 13,
-    "messages": "d21;f0",
-    "terminus": "",
-    "before": "",
+    "status": "teilweise gestrichen",
+    "clt": "2612012145",
+    "delay": 37,
+    "messages": "d21;d7;f0;f2000",
+    "terminus": "endet hier",
+    "before": "Treuchtlingen",
     "after": "",
     "plannedTime": "2026-12-01T20:05:00.000Z",
-    "loggedDelay": 13
+    "loggedDelay": 37
   },
   "1400460681812938924-2612012241-2": {
     "status": "planmäßig",
