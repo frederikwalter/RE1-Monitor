@@ -330,15 +330,15 @@
     "loggedDelay": 153
   },
   "6106442635410950120-2612020507-2": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "",
+    "status": "gestrichen",
+    "clt": "2612020445",
+    "delay": 45,
+    "messages": "d36;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-02T04:22:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 45
   },
   "-7272995831113849677-2612021048-2": {
     "status": "planmäßig",
