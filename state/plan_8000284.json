@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26113011": true,
     "26113012": true,
     "26113013": true,
     "26113014": true,
@@ -81,22 +80,10 @@
     "26120323": true,
     "26120400": true,
     "26120401": true,
-    "26120404": true
+    "26120404": true,
+    "26120405": true
   },
   "stops": {
-    "-7272995831113849677-2611301048-3": {
-      "tl": {
-        "c": "RB",
-        "n": "59694",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2611301121",
-        "pp": "7",
-        "l": "RE1",
-        "ppth": "Treuchtlingen|Roth"
-      }
-    },
     "1050705573957811134-2611302040-3": {
       "tl": {
         "c": "RB",
@@ -329,6 +316,19 @@
         "pp": "5",
         "l": "RE1",
         "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Roth"
+      }
+    },
+    "6106442635410950120-2612040507-1": {
+      "tl": {
+        "c": "RE",
+        "n": "4001",
+        "t": "p"
+      },
+      "dp": {
+        "pt": "2612040507",
+        "pp": "8 D-F",
+        "l": "RE1",
+        "ppth": "Roth|Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf"
       }
     }
   }
