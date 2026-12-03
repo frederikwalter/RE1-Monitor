@@ -167,13 +167,13 @@
   "6306918419691815906-2612032305-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 4,
+    "delay": 12,
     "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-04T00:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 12
   },
   "6106442635410950120-2612040507-1": {
     "status": "planmäßig",
