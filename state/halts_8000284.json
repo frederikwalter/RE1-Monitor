@@ -1,15 +1,4 @@
 {
-  "1050705573957811134-2612012040-3": {
-    "status": "gestrichen",
-    "clt": "2612012145",
-    "delay": 36,
-    "messages": "d21;d7;f0;f2000",
-    "terminus": "",
-    "before": "Treuchtlingen|Roth",
-    "after": "",
-    "plannedTime": "2026-12-01T20:21:00.000Z",
-    "loggedDelay": 36
-  },
   "1400460681812938924-2612012241-3": {
     "status": "planmäßig",
     "clt": "",
@@ -382,6 +371,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-05T13:08:00.000Z",
+    "loggedDelay": 0
+  },
+  "5439808080795220879-2612051407-3": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-05T14:49:00.000Z",
+    "loggedDelay": 0
+  },
+  "-3268395840705496538-2612051507-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-05T14:07:00.000Z",
     "loggedDelay": 0
   }
 }
