@@ -317,5 +317,27 @@
     "after": "",
     "plannedTime": "2026-12-05T10:07:00.000Z",
     "loggedDelay": 0
+  },
+  "1259468410947182792-2612051103-7": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-05T11:55:00.000Z",
+    "loggedDelay": 0
+  },
+  "1073334805888498002-2612051208-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-05T11:08:00.000Z",
+    "loggedDelay": 0
   }
 }
