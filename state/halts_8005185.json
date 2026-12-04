@@ -157,7 +157,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 4,
-    "messages": "d36;d47",
+    "messages": "d36;d43;d47;f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -195,6 +195,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-04T22:06:00.000Z",
+    "loggedDelay": 0
+  },
+  "6306918419691815906-2612042305-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-04T23:49:00.000Z",
     "loggedDelay": 0
   }
 }
