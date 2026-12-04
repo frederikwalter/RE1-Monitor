@@ -673,34 +673,34 @@
   "5321437189916721296-2612042104-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 46,
+    "delay": 47,
     "messages": "d31;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-04T21:21:00.000Z",
-    "loggedDelay": 46
+    "loggedDelay": 47
   },
   "1400460681812938924-2612042241-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 34,
+    "messages": "d21;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-04T21:41:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 34
   },
   "-6290496658523110803-2612042340-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 3,
+    "messages": "d21",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-04T22:40:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 3
   }
 }
