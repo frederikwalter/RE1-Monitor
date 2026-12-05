@@ -486,13 +486,13 @@
   "2937539297421099214-2612052305-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 4,
-    "messages": "",
+    "delay": 12,
+    "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T00:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 12
   },
   "-3901580007931980802-2612060500-8": {
     "status": "planmäßig",
