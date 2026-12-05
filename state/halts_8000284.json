@@ -244,7 +244,7 @@
   "83079419740237979-2612051004-3": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 16,
+    "delay": 15,
     "messages": "d36",
     "terminus": "",
     "before": "",
@@ -266,19 +266,19 @@
   "1259468410947182792-2612051103-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 8,
-    "messages": "f2000",
+    "delay": 3,
+    "messages": "d42;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-05T11:55:00.000Z",
-    "loggedDelay": 9
+    "loggedDelay": 3
   },
   "1073334805888498002-2612051208-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 3,
+    "messages": "f0;f1000;f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -288,8 +288,8 @@
   "1569485389179239909-2612051204-3": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 3,
+    "messages": "d68",
     "terminus": "",
     "before": "",
     "after": "",
@@ -310,13 +310,13 @@
   "7262523588411774200-2612051304-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 8,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-05T13:55:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 8
   },
   "2876387611325759240-2612051408-1": {
     "status": "planmäßig",
@@ -514,6 +514,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T00:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "-3901580007931980802-2612060500-8": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-06T05:54:00.000Z",
+    "loggedDelay": 0
+  },
+  "-3535627008434506774-2612060607-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-06T05:07:00.000Z",
     "loggedDelay": 0
   }
 }
