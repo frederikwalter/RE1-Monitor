@@ -629,7 +629,7 @@
   "7262523588411774200-2612061304-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 8,
+    "delay": 7,
     "messages": "d43",
     "terminus": "",
     "before": "",
@@ -651,7 +651,7 @@
   "5439808080795220879-2612061407-3": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 2,
+    "delay": 4,
     "messages": "f2000",
     "terminus": "",
     "before": "",
@@ -662,7 +662,7 @@
   "-3268395840705496538-2612061507-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 4,
+    "delay": 3,
     "messages": "",
     "terminus": "",
     "before": "",
