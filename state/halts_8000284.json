@@ -585,19 +585,19 @@
   "1259468410947182792-2612061103-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 26,
+    "delay": 31,
     "messages": "d47;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T11:55:00.000Z",
-    "loggedDelay": 26
+    "loggedDelay": 31
   },
   "1073334805888498002-2612061208-1": {
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -607,7 +607,7 @@
   "1569485389179239909-2612061204-3": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 37,
+    "delay": 39,
     "messages": "d48;f2000",
     "terminus": "",
     "before": "",
@@ -618,24 +618,24 @@
   "-7111542173623466627-2612061307-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 25,
+    "delay": 31,
     "messages": "d48;f0;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T12:07:00.000Z",
-    "loggedDelay": 25
+    "loggedDelay": 31
   },
   "7262523588411774200-2612061304-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 6,
+    "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T13:55:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 6
   },
   "2876387611325759240-2612061408-1": {
     "status": "planmäßig",
@@ -651,7 +651,7 @@
   "5439808080795220879-2612061407-3": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 2,
     "messages": "f2000",
     "terminus": "",
     "before": "",
@@ -673,13 +673,13 @@
   "-1397927430332464786-2612061504-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 20,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T15:56:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 20
   },
   "-8253571500114866383-2612061608-1": {
     "status": "planmäßig",
