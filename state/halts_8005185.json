@@ -332,13 +332,13 @@
   "3081247280505181253-2612060703-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 10,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T07:40:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 10
   },
   "5313323300037143342-2612060907-2": {
     "status": "planmäßig",
@@ -503,6 +503,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-06T22:22:00.000Z",
+    "loggedDelay": 0
+  },
+  "2937539297421099214-2612062305-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-06T23:49:00.000Z",
     "loggedDelay": 0
   }
 }
