@@ -1,26 +1,4 @@
 {
-  "9056467743579878345-2612040904-6": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 22,
-    "messages": "d48;f0",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-04T09:21:00.000Z",
-    "loggedDelay": 22
-  },
-  "-7272995831113849677-2612041048-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 4,
-    "messages": "d43;f0",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-04T09:48:00.000Z",
-    "loggedDelay": 4
-  },
   "4082305979675784231-2612041140-1": {
     "status": "planmäßig",
     "clt": "",
@@ -234,7 +212,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
@@ -244,24 +222,24 @@
   "9056467743579878345-2612070904-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 51,
+    "delay": 49,
     "messages": "d48;f2000",
     "terminus": "",
     "before": "Dachau Bahnhof|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf",
     "after": "",
     "plannedTime": "2026-12-07T09:21:00.000Z",
-    "loggedDelay": 51
+    "loggedDelay": 49
   },
   "-7272995831113849677-2612071048-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 4,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-07T09:48:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 4
   },
   "4082305979675784231-2612071140-1": {
     "status": "planmäßig",
@@ -277,13 +255,13 @@
   "-7456143198501088009-2612071104-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 14,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-07T11:21:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 14
   },
   "626977661704488830-2612071340-1": {
     "status": "planmäßig",

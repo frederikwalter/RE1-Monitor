@@ -464,13 +464,13 @@
   "-7272995831113849677-2612071048-2": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 5,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-07T10:06:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 5
   },
   "1050705573957811134-2612072040-2": {
     "status": "planmäßig",
