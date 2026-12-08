@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26120507": true,
     "26120508": true,
     "26120509": true,
     "26120510": true,
@@ -85,28 +84,10 @@
     "26120821": true,
     "26120822": true,
     "26120823": true,
-    "26120900": true
+    "26120900": true,
+    "26120901": true
   },
   "stops": {
-    "5909422659134048484-2612050707-2": {
-      "tl": {
-        "c": "RB",
-        "n": "59401",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2612050722",
-        "pp": "3",
-        "l": "RE1",
-        "ppth": "Nürnberg Hbf"
-      },
-      "dp": {
-        "pt": "2612050722",
-        "pp": "3",
-        "l": "RE1",
-        "ppth": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf"
-      }
-    },
     "-1057426437887266667-2612050704-6": {
       "tl": {
         "c": "RB",
@@ -938,6 +919,25 @@
       },
       "dp": {
         "pt": "2612082306",
+        "pp": "2",
+        "l": "RE1",
+        "ppth": "Nürnberg Hbf"
+      }
+    },
+    "6306918419691815906-2612082250-12": {
+      "tl": {
+        "c": "RE",
+        "n": "4046",
+        "t": "p"
+      },
+      "ar": {
+        "pt": "2612090103",
+        "pp": "2",
+        "l": "RE1",
+        "ppth": "München Hbf|Dachau Bahnhof|Petershausen(Obb)|Paindorf|Reichertshausen(Ilm)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Baar-Ebenhausen|Ingolstadt Hbf|Gaimersheim|Treuchtlingen"
+      },
+      "dp": {
+        "pt": "2612090103",
         "pp": "2",
         "l": "RE1",
         "ppth": "Nürnberg Hbf"
