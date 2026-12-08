@@ -333,7 +333,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
@@ -343,13 +343,13 @@
   "8571379389842677519-2612081304-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 29,
+    "delay": 36,
     "messages": "d48;d64",
     "terminus": "",
     "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Ingolstadt Hbf",
     "after": "",
     "plannedTime": "2026-12-08T13:21:00.000Z",
-    "loggedDelay": 29
+    "loggedDelay": 36
   },
   "5317053380680306647-2612081540-1": {
     "status": "planmäßig",
@@ -365,13 +365,13 @@
   "8999201779717204412-2612081504-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 17,
     "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-08T15:21:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 17
   },
   "5088136795344272971-2612081740-1": {
     "status": "planmäßig",
@@ -503,6 +503,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-09T06:40:00.000Z",
+    "loggedDelay": 0
+  },
+  "-1057426437887266667-2612090704-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-09T07:22:00.000Z",
     "loggedDelay": 0
   }
 }
