@@ -387,13 +387,13 @@
   "4261737417841218390-2612081704-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 27,
+    "delay": 28,
     "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-08T17:21:00.000Z",
-    "loggedDelay": 27
+    "loggedDelay": 28
   },
   "5387343533704894725-2612081940-1": {
     "status": "planmäßig",
