@@ -627,21 +627,21 @@
     "loggedDelay": 6
   },
   "4261737417841218390-2612091704-6": {
-    "status": "planmäßig",
-    "clt": "",
+    "status": "gestrichen",
+    "clt": "2612091819",
     "delay": 51,
-    "messages": "d36;d48",
+    "messages": "d36;d48;f2000",
     "terminus": "",
-    "before": "",
+    "before": "München Hbf|Petershausen(Obb)",
     "after": "",
     "plannedTime": "2026-12-09T17:21:00.000Z",
     "loggedDelay": 51
   },
   "5387343533704894725-2612091940-1": {
-    "status": "planmäßig",
-    "clt": "",
+    "status": "gestrichen",
+    "clt": "2612091819",
     "delay": 0,
-    "messages": "",
+    "messages": "d36",
     "terminus": "",
     "before": "",
     "after": "",
@@ -651,13 +651,13 @@
   "7347363591020888163-2612091904-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 19,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-09T19:22:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 19
   },
   "1050705573957811134-2612092040-1": {
     "status": "planmäßig",

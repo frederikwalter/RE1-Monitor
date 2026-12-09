@@ -84,25 +84,6 @@
     "26121012": true
   },
   "stops": {
-    "-2734995039975038553-2612061704-6": {
-      "tl": {
-        "c": "RB",
-        "n": "59410",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2612061839",
-        "pp": "2",
-        "l": "RE1",
-        "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf"
-      },
-      "dp": {
-        "pt": "2612061839",
-        "pp": "2",
-        "l": "RE1",
-        "ppth": "Nürnberg Hbf"
-      }
-    },
     "-2293696810884829255-2612061908-2": {
       "tl": {
         "c": "RB",

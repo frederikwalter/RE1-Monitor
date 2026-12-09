@@ -97,19 +97,6 @@
         "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Roth"
       }
     },
-    "-6208140427880646318-2612061808-1": {
-      "tl": {
-        "c": "RE",
-        "n": "4033",
-        "t": "p"
-      },
-      "dp": {
-        "pt": "2612061808",
-        "pp": "5 C-F",
-        "l": "RE1",
-        "ppth": "Augsburg Hbf|München Hbf"
-      }
-    },
     "-3282248456543454646-2612061758-3": {
       "tl": {
         "c": "RE",
