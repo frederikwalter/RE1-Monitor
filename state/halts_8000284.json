@@ -10,17 +10,6 @@
     "plannedTime": "2026-12-06T15:56:00.000Z",
     "loggedDelay": 9
   },
-  "-8253571500114866383-2612061608-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "d31;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-06T15:08:00.000Z",
-    "loggedDelay": 0
-  },
   "-6578855539056541812-2612061605-3": {
     "status": "planmäßig",
     "clt": "",
