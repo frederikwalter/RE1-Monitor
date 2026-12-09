@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26120618": true,
     "26120619": true,
     "26120620": true,
     "26120621": true,
@@ -89,7 +88,8 @@
     "26121008": true,
     "26121009": true,
     "26121010": true,
-    "26121011": true
+    "26121011": true,
+    "26121012": true
   },
   "stops": {
     "1643753801811866112-2612070540-1": {
@@ -1051,6 +1051,19 @@
         "pp": "4",
         "l": "RE1",
         "ppth": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf"
+      }
+    },
+    "-7456143198501088009-2612101104-6": {
+      "tl": {
+        "c": "RE",
+        "n": "4014",
+        "t": "p"
+      },
+      "ar": {
+        "pt": "2612101221",
+        "pp": "3",
+        "l": "RE1",
+        "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf"
       }
     }
   }
