@@ -1,15 +1,4 @@
 {
-  "5088136795344272971-2612071740-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 3,
-    "messages": "d43",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-07T16:40:00.000Z",
-    "loggedDelay": 3
-  },
   "4261737417841218390-2612071704-6": {
     "status": "planmäßig",
     "clt": "",
@@ -696,45 +685,45 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 8,
-    "messages": "d31;f0;q93",
+    "messages": "d31;f0;f2000;q93",
     "terminus": "",
     "before": "",
-    "after": "",
+    "after": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|Petershausen(Obb)|München Hbf",
     "plannedTime": "2026-12-10T14:40:00.000Z",
     "loggedDelay": 8
   },
   "8999201779717204412-2612101504-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 33,
+    "delay": 40,
     "messages": "d31;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-10T15:21:00.000Z",
-    "loggedDelay": 33
+    "loggedDelay": 40
   },
   "5088136795344272971-2612101740-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "d31",
+    "delay": 9,
+    "messages": "d31;f0",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-10T16:40:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 9
   },
   "4261737417841218390-2612101704-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 18,
-    "messages": "d31;q93",
+    "delay": 62,
+    "messages": "d31;f2000;q93",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-10T17:21:00.000Z",
-    "loggedDelay": 18
+    "loggedDelay": 62
   },
   "5387343533704894725-2612101940-1": {
     "status": "planmäßig",
@@ -877,6 +866,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-11T09:48:00.000Z",
+    "loggedDelay": 0
+  },
+  "4082305979675784231-2612111140-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-11T10:40:00.000Z",
     "loggedDelay": 0
   }
 }
