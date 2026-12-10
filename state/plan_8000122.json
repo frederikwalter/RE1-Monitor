@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26120723": true,
     "26120800": true,
     "26120801": true,
     "26120802": true,
@@ -89,22 +88,10 @@
     "26121113": true,
     "26121114": true,
     "26121115": true,
-    "26121116": true
+    "26121116": true,
+    "26121117": true
   },
   "stops": {
-    "-6290496658523110803-2612072340-1": {
-      "tl": {
-        "c": "RE",
-        "n": "4043",
-        "t": "p"
-      },
-      "dp": {
-        "pt": "2612072340",
-        "pp": "",
-        "l": "RE1",
-        "ppth": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|Petershausen(Obb)|Dachau Bahnhof|München Hbf"
-      }
-    },
     "-3901580007931980802-2612080500-7": {
       "tl": {
         "c": "RE",
@@ -1116,6 +1103,19 @@
         "pp": "3",
         "l": "RE1",
         "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf"
+      }
+    },
+    "-2069890834076183464-2612111740-1": {
+      "tl": {
+        "c": "RB",
+        "n": "4031",
+        "t": "p"
+      },
+      "dp": {
+        "pt": "2612111740",
+        "pp": "4",
+        "l": "RE1",
+        "ppth": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf"
       }
     }
   }
