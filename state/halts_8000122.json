@@ -740,9 +740,9 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d31;f2000",
     "terminus": "",
-    "before": "",
+    "before": "München Hbf|Augsburg Hbf",
     "after": "",
     "plannedTime": "2026-12-11T07:22:00.000Z",
     "loggedDelay": 0
@@ -855,6 +855,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-11T16:40:00.000Z",
+    "loggedDelay": 0
+  },
+  "4261737417841218390-2612111704-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-11T17:21:00.000Z",
+    "loggedDelay": 0
+  },
+  "6106442635410950120-2612110507-100": {
+    "status": "gestrichen",
+    "clt": "2612110021",
+    "delay": 0,
+    "messages": "d31;f2000",
+    "terminus": "",
+    "before": "Nürnberg Hbf|Roth",
+    "after": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf",
+    "plannedTime": "2026-12-11T04:40:00.000Z",
     "loggedDelay": 0
   }
 }
