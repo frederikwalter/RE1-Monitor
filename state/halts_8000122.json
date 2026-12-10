@@ -717,13 +717,13 @@
   "-1057426437887266667-2612100704-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 3,
+    "delay": 4,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-10T07:22:00.000Z",
-    "loggedDelay": 3
+    "loggedDelay": 4
   },
   "8154882097326457376-2612100940-1": {
     "status": "planmäßig",
