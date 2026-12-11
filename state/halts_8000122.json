@@ -1,15 +1,4 @@
 {
-  "-98008039288566415-2612080740-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "d43",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-08T06:40:00.000Z",
-    "loggedDelay": 0
-  },
   "-1057426437887266667-2612080704-6": {
     "status": "planmäßig",
     "clt": "",
@@ -706,35 +695,35 @@
   "-3901580007931980802-2612110500-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 60,
-    "messages": "d31;d34",
+    "delay": 65,
+    "messages": "d31;d34;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-11T05:21:00.000Z",
-    "loggedDelay": 60
+    "loggedDelay": 65
   },
   "-98008039288566415-2612110740-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 3,
     "messages": "d31",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-11T06:40:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 3
   },
   "-1057426437887266667-2612110704-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 11,
+    "delay": 8,
     "messages": "d31;f2000",
     "terminus": "",
     "before": "München Hbf|Augsburg Hbf",
     "after": "",
     "plannedTime": "2026-12-11T07:22:00.000Z",
-    "loggedDelay": 11
+    "loggedDelay": 8
   },
   "8154882097326457376-2612110940-1": {
     "status": "planmäßig",
