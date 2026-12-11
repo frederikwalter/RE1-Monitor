@@ -1,15 +1,4 @@
 {
-  "8571379389842677519-2612081304-6": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 49,
-    "messages": "d48;d64",
-    "terminus": "",
-    "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Ingolstadt Hbf",
-    "after": "",
-    "plannedTime": "2026-12-08T13:21:00.000Z",
-    "loggedDelay": 49
-  },
   "5317053380680306647-2612081540-1": {
     "status": "planmäßig",
     "clt": "",
@@ -707,7 +696,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -717,19 +706,19 @@
   "8571379389842677519-2612111304-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 34,
+    "delay": 44,
     "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-11T13:21:00.000Z",
-    "loggedDelay": 34
+    "loggedDelay": 44
   },
   "5317053380680306647-2612111540-1": {
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d31",
     "terminus": "",
     "before": "",
     "after": "",
@@ -739,19 +728,19 @@
   "-7930039975586744070-2612111504-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 13,
+    "messages": "d31;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-11T15:21:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 13
   },
   "-2069890834076183464-2612111740-1": {
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d31",
     "terminus": "",
     "before": "",
     "after": "",
@@ -762,7 +751,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d31",
     "terminus": "",
     "before": "",
     "after": "",
@@ -784,7 +773,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d31",
     "terminus": "",
     "before": "",
     "after": "",
@@ -795,7 +784,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d31",
     "terminus": "",
     "before": "",
     "after": "",
