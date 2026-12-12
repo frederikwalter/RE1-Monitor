@@ -350,5 +350,16 @@
     "after": "",
     "plannedTime": "2026-12-12T20:21:00.000Z",
     "loggedDelay": 0
+  },
+  "2957887540083220261-2612122104-6": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-12T21:39:00.000Z",
+    "loggedDelay": 0
   }
 }
