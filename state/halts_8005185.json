@@ -288,7 +288,7 @@
   "-2734995039975038553-2612121704-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 36,
+    "delay": 39,
     "messages": "d43;d5;f0;f2000",
     "terminus": "",
     "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Treuchtlingen",
@@ -310,7 +310,7 @@
   "6296899451022645850-2612121904-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 9,
+    "delay": 10,
     "messages": "",
     "terminus": "",
     "before": "",

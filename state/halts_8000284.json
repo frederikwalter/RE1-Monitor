@@ -409,7 +409,7 @@
   "-2734995039975038553-2612121704-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 35,
+    "delay": 37,
     "messages": "d43;d5;f0;f2000",
     "terminus": "",
     "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Treuchtlingen|Roth",
@@ -431,7 +431,7 @@
   "-3282248456543454646-2612121758-3": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 6,
+    "delay": 9,
     "messages": "d48",
     "terminus": "",
     "before": "",
@@ -442,7 +442,7 @@
   "-2293696810884829255-2612121908-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 29,
+    "delay": 30,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -453,7 +453,7 @@
   "6296899451022645850-2612121904-7": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 8,
+    "delay": 9,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -487,7 +487,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f0",
     "terminus": "",
     "before": "",
     "after": "",
@@ -668,6 +668,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-13T11:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "3129183505460165091-2612131305-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-13T12:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "-1258155134682084016-2612131308-5": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-13T12:53:00.000Z",
     "loggedDelay": 0
   }
 }
