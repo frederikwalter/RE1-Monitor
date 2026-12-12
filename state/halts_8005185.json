@@ -233,7 +233,7 @@
   "-7111542173623466627-2612121307-2": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 1,
+    "delay": 0,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -244,8 +244,8 @@
   "7262523588411774200-2612121304-6": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 9,
-    "messages": "",
+    "delay": 8,
+    "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
