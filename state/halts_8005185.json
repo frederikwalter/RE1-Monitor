@@ -1,15 +1,4 @@
 {
-  "6306918419691815906-2612102305-6": {
-    "status": "gestrichen",
-    "clt": "2612101213",
-    "delay": 0,
-    "messages": "d55",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-10T23:49:00.000Z",
-    "loggedDelay": 0
-  },
   "6106442635410950120-2612110507-2": {
     "status": "planmäßig",
     "clt": "",
@@ -20,17 +9,6 @@
     "after": "Ingolstadt Hbf|Rohrbach(Ilm)|Pfaffenhofen(Ilm)|München Hbf",
     "plannedTime": "2026-12-11T04:22:00.000Z",
     "loggedDelay": 0
-  },
-  "5212869643501350082-2612102305-6": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 18,
-    "messages": "d55",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-10T23:49:00.000Z",
-    "loggedDelay": 17
   },
   "-7272995831113849677-2612111048-2": {
     "status": "planmäßig",

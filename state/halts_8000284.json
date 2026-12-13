@@ -828,10 +828,10 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d36",
     "terminus": "",
     "before": "",
-    "after": "",
+    "after": "Allersberg(Rothsee)|Kinding(Altmühltal)|Ingolstadt Nord|Ingolstadt Hbf",
     "plannedTime": "2026-12-14T04:08:00.000Z",
     "loggedDelay": 0
   },
@@ -839,9 +839,9 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d36",
     "terminus": "",
-    "before": "",
+    "before": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
     "after": "",
     "plannedTime": "2026-12-14T05:53:00.000Z",
     "loggedDelay": 0
@@ -894,10 +894,10 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d36",
     "terminus": "",
     "before": "",
-    "after": "",
+    "after": "Allersberg(Rothsee)|Kinding(Altmühltal)|Ingolstadt Nord|Ingolstadt Hbf",
     "plannedTime": "2026-12-14T08:05:00.000Z",
     "loggedDelay": 0
   },
@@ -905,9 +905,9 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "f2000",
+    "messages": "d36;f2000",
     "terminus": "",
-    "before": "",
+    "before": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
     "after": "",
     "plannedTime": "2026-12-14T09:53:00.000Z",
     "loggedDelay": 0
@@ -1009,6 +1009,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-14T16:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "5439808080795220879-2612141707-8": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-14T17:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "-8483210532685931151-2612141805-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-14T17:05:00.000Z",
     "loggedDelay": 0
   }
 }
