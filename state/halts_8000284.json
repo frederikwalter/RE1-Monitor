@@ -629,24 +629,24 @@
   "-1258155134682084016-2612131308-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 43,
+    "delay": 64,
     "messages": "d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-13T12:53:00.000Z",
-    "loggedDelay": 43
+    "loggedDelay": 64
   },
   "1569485389179239909-2612131304-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 29,
     "messages": "d37;d48;f2000",
     "terminus": "",
     "before": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
     "after": "",
     "plannedTime": "2026-12-13T13:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 29
   },
   "2955794499665047911-2612131405-1": {
     "status": "gestrichen",
@@ -662,13 +662,13 @@
   "1073334805888498002-2612131505-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 24,
     "messages": "d37",
     "terminus": "",
     "before": "",
     "after": "Allersberg(Rothsee)|Kinding(Altmühltal)|Ingolstadt Nord|Ingolstadt Hbf",
     "plannedTime": "2026-12-13T14:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 24
   },
   "3295978901411191305-2612131508-5": {
     "status": "gestrichen",
@@ -684,13 +684,13 @@
   "8571379389842677519-2612131504-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 17,
     "messages": "d37",
     "terminus": "",
     "before": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
     "after": "",
     "plannedTime": "2026-12-13T15:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 17
   },
   "-2307919218186410793-2612131605-1": {
     "status": "planmäßig",
@@ -899,6 +899,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-14T06:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "3128381161323646090-2612140808-5": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-14T07:53:00.000Z",
     "loggedDelay": 0
   }
 }
