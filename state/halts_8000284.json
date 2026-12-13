@@ -508,57 +508,57 @@
   "-510032929964060592-2612130705-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 17,
+    "delay": 0,
     "messages": "d36;f0;f2000",
     "terminus": "",
     "before": "",
-    "after": "",
+    "after": "Allersberg(Rothsee)",
     "plannedTime": "2026-12-13T06:05:00.000Z",
-    "loggedDelay": 17
+    "loggedDelay": 0
   },
   "206714484708172770-2612130803-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 34,
+    "messages": "d55",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-13T07:03:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 34
   },
   "3128381161323646090-2612130808-5": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 12,
-    "messages": "",
+    "status": "gestrichen",
+    "clt": "2612130829",
+    "delay": 48,
+    "messages": "d36;d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-13T07:53:00.000Z",
-    "loggedDelay": 12
+    "loggedDelay": 48
   },
   "-251625794373955703-2612130905-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "",
+    "status": "gestrichen",
+    "clt": "2612130835",
+    "delay": 40,
+    "messages": "d37;d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-13T08:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 40
   },
   "6909846926150618775-2612130908-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 18,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-13T08:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 18
   },
   "-6365333050782200617-2612130904-9": {
     "status": "planmäßig",
