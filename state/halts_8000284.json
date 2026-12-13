@@ -1,15 +1,4 @@
 {
-  "1400460681812938924-2612102241-3": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": -2,
-    "messages": "",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-10T22:23:00.000Z",
-    "loggedDelay": 0
-  },
   "6306918419691815906-2612102305-7": {
     "status": "gestrichen",
     "clt": "2612101213",
@@ -805,7 +794,7 @@
   "-1492094591103781489-2612132109-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 30,
+    "delay": 31,
     "messages": "d36",
     "terminus": "",
     "before": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
@@ -816,24 +805,24 @@
   "-1734804500819434690-2612132305-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 15,
-    "messages": "d36",
+    "delay": 20,
+    "messages": "d36;f0",
     "terminus": "",
     "before": "",
     "after": "Allersberg(Rothsee)|Kinding(Altmühltal)|Ingolstadt Nord|Ingolstadt Hbf",
     "plannedTime": "2026-12-13T22:05:00.000Z",
-    "loggedDelay": 15
+    "loggedDelay": 20
   },
   "4261737417841218390-2612132304-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 4,
+    "delay": 13,
     "messages": "d36;d37",
     "terminus": "",
     "before": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
     "after": "",
     "plannedTime": "2026-12-13T23:50:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 13
   },
   "6106442635410950120-2612140508-1": {
     "status": "planmäßig",
@@ -971,7 +960,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -982,7 +971,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -998,6 +987,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-14T15:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "2876387611325759240-2612141705-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-14T16:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "5866365720309048992-2612141708-5": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-14T16:53:00.000Z",
     "loggedDelay": 0
   }
 }
