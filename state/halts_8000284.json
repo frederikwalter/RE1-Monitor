@@ -1003,7 +1003,7 @@
   "-7362465470850527599-2612141908-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 39,
+    "delay": 43,
     "messages": "d48;f2000",
     "terminus": "",
     "before": "",
@@ -1014,46 +1014,46 @@
   "-6578855539056541812-2612141904-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 12,
     "messages": "d37;f2000",
     "terminus": "",
     "before": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
     "after": "",
     "plannedTime": "2026-12-14T19:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 12
   },
   "-8110258217593167614-2612142005-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 17,
-    "messages": "d48",
+    "delay": 35,
+    "messages": "d48;f0;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-14T19:05:00.000Z",
-    "loggedDelay": 17
+    "loggedDelay": 35
   },
   "-6208140427880646318-2612142105-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 7,
+    "messages": "f0",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-14T20:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 7
   },
   "1039464768699813609-2612142108-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 25,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-14T20:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 25
   },
   "4261737417841218390-2612142304-9": {
     "status": "planmäßig",
@@ -1185,6 +1185,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-15T12:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "1569485389179239909-2612151304-9": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-15T13:53:00.000Z",
     "loggedDelay": 0
   }
 }
