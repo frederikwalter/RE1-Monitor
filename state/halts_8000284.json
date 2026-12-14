@@ -817,7 +817,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 12,
-    "messages": "d32",
+    "messages": "d32;f2000",
     "terminus": "",
     "before": "",
     "after": "",
