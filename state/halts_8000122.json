@@ -1,13 +1,1 @@
-{
-  "-2734995039975038553-2612121704-100": {
-    "status": "zusätzlich",
-    "clt": "",
-    "delay": 33,
-    "messages": "d5;f0;f2000",
-    "terminus": "",
-    "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf",
-    "after": "Roth|Nürnberg Hbf",
-    "plannedTime": "2026-12-12T17:21:00.000Z",
-    "loggedDelay": 33
-  }
-}
+{}

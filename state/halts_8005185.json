@@ -1,15 +1,4 @@
 {
-  "-2734995039975038553-2612121704-6": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 39,
-    "messages": "d43;d5;f0;f2000",
-    "terminus": "",
-    "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Treuchtlingen",
-    "after": "Nürnberg Hbf",
-    "plannedTime": "2026-12-12T17:39:00.000Z",
-    "loggedDelay": 36
-  },
   "-2293696810884829255-2612121908-2": {
     "status": "planmäßig",
     "clt": "",
