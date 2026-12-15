@@ -1,37 +1,4 @@
 {
-  "-2734995039975038553-2612121704-7": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 37,
-    "messages": "d43;d5;f0;f2000",
-    "terminus": "",
-    "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Treuchtlingen|Roth",
-    "after": "",
-    "plannedTime": "2026-12-12T17:55:00.000Z",
-    "loggedDelay": 35
-  },
-  "-3282248456543454646-2612121758-3": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 9,
-    "messages": "d48",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-12T18:49:00.000Z",
-    "loggedDelay": 6
-  },
-  "-2293696810884829255-2612121908-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 30,
-    "messages": "f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-12T18:08:00.000Z",
-    "loggedDelay": 29
-  },
   "6296899451022645850-2612121904-7": {
     "status": "planmäßig",
     "clt": "",
@@ -959,7 +926,7 @@
   "5439808080795220879-2612151707-8": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 4,
+    "delay": 3,
     "messages": "d43;d45",
     "terminus": "",
     "before": "",
@@ -981,8 +948,8 @@
   "-8253571500114866383-2612151905-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 3,
+    "messages": "f0",
     "terminus": "",
     "before": "",
     "after": "",
@@ -992,19 +959,19 @@
   "-7362465470850527599-2612151908-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 6,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-15T18:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 6
   },
   "-6578855539056541812-2612151904-9": {
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "f2000",
+    "messages": "d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -1014,7 +981,7 @@
   "-8110258217593167614-2612152005-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 2,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -1185,6 +1152,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-16T11:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "3129183505460165091-2612161305-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-16T12:05:00.000Z",
     "loggedDelay": 0
   }
 }
