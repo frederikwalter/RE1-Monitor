@@ -1,26 +1,4 @@
 {
-  "5439808080795220879-2612131704-9": {
-    "status": "gestrichen",
-    "clt": "2612131756",
-    "delay": 47,
-    "messages": "d36;d51;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-13T17:53:00.000Z",
-    "loggedDelay": 47
-  },
-  "-8483210532685931151-2612131805-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 6,
-    "messages": "d43;f0",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-13T17:05:00.000Z",
-    "loggedDelay": 7
-  },
   "-8253571500114866383-2612131905-1": {
     "status": "gestrichen",
     "clt": "2612131758",
@@ -904,7 +882,7 @@
   "5439808080795220879-2612161707-8": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 13,
+    "delay": 17,
     "messages": "d48",
     "terminus": "",
     "before": "",
@@ -915,7 +893,7 @@
   "-8483210532685931151-2612161805-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 1,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -926,13 +904,13 @@
   "-8253571500114866383-2612161905-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 15,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-16T18:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 15
   },
   "-7362465470850527599-2612161908-5": {
     "status": "planmäßig",
@@ -949,7 +927,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
@@ -1086,6 +1064,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-17T10:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "83079419740237979-2612171104-9": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-17T11:53:00.000Z",
     "loggedDelay": 0
   }
 }
