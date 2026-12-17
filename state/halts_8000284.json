@@ -1,15 +1,4 @@
 {
-  "-6208140427880646318-2612142105-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 9,
-    "messages": "d48;f0;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-14T20:05:00.000Z",
-    "loggedDelay": 7
-  },
   "1039464768699813609-2612142108-5": {
     "status": "planmäßig",
     "clt": "",
@@ -849,7 +838,7 @@
   "-6578855539056541812-2612171904-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 10,
+    "delay": 9,
     "messages": "f2000",
     "terminus": "",
     "before": "",
@@ -871,7 +860,7 @@
   "-6208140427880646318-2612172105-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 5,
+    "delay": 4,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -882,24 +871,24 @@
   "1039464768699813609-2612172108-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 8,
+    "messages": "d45;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-17T20:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 8
   },
   "-1492094591103781489-2612172109-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 22,
-    "messages": "",
+    "delay": 29,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-17T21:42:00.000Z",
-    "loggedDelay": 22
+    "loggedDelay": 29
   },
   "-1734804500819434690-2612172305-1": {
     "status": "planmäßig",
@@ -1064,6 +1053,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-18T13:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "1073334805888498002-2612181505-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-18T14:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "3295978901411191305-2612181508-5": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-18T14:53:00.000Z",
     "loggedDelay": 0
   }
 }
