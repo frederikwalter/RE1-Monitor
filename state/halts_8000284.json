@@ -1,15 +1,4 @@
 {
-  "1073334805888498002-2612141505-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 63,
-    "messages": "d37;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "Allersberg(Rothsee)|Kinding(Altmühltal)|Ingolstadt Nord|Ingolstadt Hbf",
-    "plannedTime": "2026-12-14T14:05:00.000Z",
-    "loggedDelay": 63
-  },
   "8571379389842677519-2612141504-9": {
     "status": "planmäßig",
     "clt": "",
@@ -882,8 +871,8 @@
   "8571379389842677519-2612171504-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "f2000",
+    "delay": 3,
+    "messages": "d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -1108,6 +1097,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-18T07:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "-251625794373955703-2612180905-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-18T08:05:00.000Z",
     "loggedDelay": 0
   }
 }
