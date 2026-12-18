@@ -1,26 +1,4 @@
 {
-  "-6578855539056541812-2612151904-9": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 4,
-    "messages": "d33;d48;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-15T19:53:00.000Z",
-    "loggedDelay": 5
-  },
-  "-8110258217593167614-2612152005-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 1,
-    "messages": "",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-15T19:05:00.000Z",
-    "loggedDelay": 0
-  },
   "-6208140427880646318-2612152105-1": {
     "status": "planmäßig",
     "clt": "",
@@ -904,7 +882,7 @@
   "-7362465470850527599-2612181908-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 21,
+    "delay": 20,
     "messages": "d43",
     "terminus": "",
     "before": "",
@@ -915,7 +893,7 @@
   "-6578855539056541812-2612181904-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 5,
+    "delay": 4,
     "messages": "d48",
     "terminus": "",
     "before": "",
@@ -926,8 +904,8 @@
   "-8110258217593167614-2612182005-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 17,
-    "messages": "",
+    "delay": 15,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
@@ -948,24 +926,24 @@
   "1039464768699813609-2612182108-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 8,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-18T20:53:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 8
   },
   "-1492094591103781489-2612182109-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 11,
     "messages": "",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-18T21:42:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 11
   },
   "-1734804500819434690-2612182305-1": {
     "status": "planmäßig",
@@ -1048,7 +1026,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -1070,7 +1048,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
