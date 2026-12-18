@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26121510": true,
     "26121511": true,
     "26121512": true,
     "26121513": true,
@@ -86,22 +85,10 @@
     "26121900": true,
     "26121901": true,
     "26121902": true,
-    "26121903": true
+    "26121903": true,
+    "26121904": true
   },
   "stops": {
-    "-6365333050782200617-2612150904-9": {
-      "tl": {
-        "c": "RE",
-        "n": "4008",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2612151053",
-        "pp": "5",
-        "l": "RE1",
-        "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)"
-      }
-    },
     "9213468511389413742-2612151105-1": {
       "tl": {
         "c": "RE",
