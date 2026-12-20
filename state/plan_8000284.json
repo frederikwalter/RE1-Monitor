@@ -90,19 +90,6 @@
     "26122113": true
   },
   "stops": {
-    "-7362465470850527599-2612171908-5": {
-      "tl": {
-        "c": "RE",
-        "n": "4026",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2612171953",
-        "pp": "12",
-        "l": "RE1",
-        "ppth": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)"
-      }
-    },
     "-6578855539056541812-2612171904-9": {
       "tl": {
         "c": "RE",
