@@ -1,6 +1,5 @@
 {
   "slices": {
-    "26122222": true,
     "26122223": true,
     "26122300": true,
     "26122301": true,
@@ -88,22 +87,10 @@
     "26122612": true,
     "26122613": true,
     "26122614": true,
-    "26122615": true
+    "26122615": true,
+    "26122616": true
   },
   "stops": {
-    "-1492094591103781489-2612222109-9": {
-      "tl": {
-        "c": "RE",
-        "n": "4032",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2612222242",
-        "pp": "12",
-        "l": "RE1",
-        "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)"
-      }
-    },
     "-1734804500819434690-2612222305-1": {
       "tl": {
         "c": "RE",
@@ -1623,6 +1610,32 @@
         "pp": "14",
         "l": "RE1",
         "ppth": "Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)"
+      }
+    },
+    "8571379389842677519-2612261504-9": {
+      "tl": {
+        "c": "RE",
+        "n": "4020",
+        "t": "p"
+      },
+      "ar": {
+        "pt": "2612261653",
+        "pp": "14",
+        "l": "RE1",
+        "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)"
+      }
+    },
+    "-2307919218186410793-2612261605-1": {
+      "tl": {
+        "c": "RE",
+        "n": "4023",
+        "t": "p"
+      },
+      "dp": {
+        "pt": "2612261605",
+        "pp": "14",
+        "l": "RE1",
+        "ppth": "Allersberg(Rothsee)|Kinding(Altmühltal)|Ingolstadt Nord|Ingolstadt Hbf"
       }
     }
   }
