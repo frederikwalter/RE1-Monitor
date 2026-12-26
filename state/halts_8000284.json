@@ -1047,7 +1047,7 @@
   "4261737417841218390-2612252304-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 90,
+    "delay": 94,
     "messages": "d35;d48;f0;f1000;f2000",
     "terminus": "",
     "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
@@ -1350,6 +1350,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-26T18:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "-6578855539056541812-2612261904-9": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-26T19:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "-8110258217593167614-2612262005-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-26T19:05:00.000Z",
     "loggedDelay": 0
   }
 }
