@@ -1,15 +1,4 @@
 {
-  "9213468511389413742-2612231105-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-23T10:05:00.000Z",
-    "loggedDelay": 0
-  },
   "83079419740237979-2612231104-9": {
     "status": "planmäßig",
     "clt": "",
@@ -1092,7 +1081,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "d43",
     "terminus": "",
     "before": "",
     "after": "",
