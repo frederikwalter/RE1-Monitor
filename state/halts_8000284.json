@@ -1,26 +1,4 @@
 {
-  "1073334805888498002-2612241505-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 10,
-    "messages": "d48;f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-24T14:05:00.000Z",
-    "loggedDelay": 9
-  },
-  "3295978901411191305-2612241508-5": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 3,
-    "messages": "",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-24T14:53:00.000Z",
-    "loggedDelay": 0
-  },
   "8571379389842677519-2612241504-9": {
     "status": "planmäßig",
     "clt": "",
@@ -1124,7 +1102,7 @@
   "1073334805888498002-2612271505-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 1,
     "messages": "f2000",
     "terminus": "",
     "before": "",
@@ -1135,18 +1113,18 @@
   "3295978901411191305-2612271508-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 18,
-    "messages": "d64",
+    "delay": 23,
+    "messages": "d64;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-27T14:53:00.000Z",
-    "loggedDelay": 18
+    "loggedDelay": 23
   },
   "8571379389842677519-2612271504-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 5,
+    "delay": 6,
     "messages": "d64;f2000",
     "terminus": "",
     "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
@@ -1157,13 +1135,13 @@
   "-2307919218186410793-2612271605-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 15,
+    "messages": "d64",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-27T15:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 15
   },
   "2876387611325759240-2612271705-1": {
     "status": "planmäßig",
@@ -1372,6 +1350,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-28T07:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "-251625794373955703-2612280905-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-28T08:05:00.000Z",
     "loggedDelay": 0
   }
 }
