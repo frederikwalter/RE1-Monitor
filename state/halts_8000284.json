@@ -1,26 +1,4 @@
 {
-  "2876387611325759240-2612241705-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-24T16:05:00.000Z",
-    "loggedDelay": 0
-  },
-  "5866365720309048992-2612241708-5": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 1,
-    "messages": "",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-24T16:53:00.000Z",
-    "loggedDelay": 0
-  },
   "5439808080795220879-2612241704-9": {
     "status": "planmäßig",
     "clt": "",
@@ -1102,13 +1080,13 @@
   "8571379389842677519-2612271504-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 9,
+    "delay": 12,
     "messages": "d45;d64;f2000",
     "terminus": "",
     "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
     "after": "",
     "plannedTime": "2026-12-27T15:53:00.000Z",
-    "loggedDelay": 5
+    "loggedDelay": 12
   },
   "-2307919218186410793-2612271605-1": {
     "status": "planmäßig",
@@ -1124,7 +1102,7 @@
   "2876387611325759240-2612271705-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 5,
+    "delay": 4,
     "messages": "d48",
     "terminus": "",
     "before": "",
@@ -1135,13 +1113,13 @@
   "5866365720309048992-2612271708-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 13,
-    "messages": "d48;f2000",
+    "delay": 19,
+    "messages": "d45;d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-27T16:53:00.000Z",
-    "loggedDelay": 13
+    "loggedDelay": 19
   },
   "5439808080795220879-2612271704-9": {
     "status": "planmäßig",
@@ -1157,13 +1135,13 @@
   "-8483210532685931151-2612271805-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 10,
+    "messages": "d48",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2026-12-27T17:05:00.000Z",
-    "loggedDelay": 0
+    "loggedDelay": 10
   },
   "-8253571500114866383-2612271905-1": {
     "status": "planmäßig",
@@ -1350,6 +1328,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-28T09:53:00.000Z",
+    "loggedDelay": 0
+  },
+  "9213468511389413742-2612281105-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-28T10:05:00.000Z",
     "loggedDelay": 0
   }
 }
