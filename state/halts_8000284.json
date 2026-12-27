@@ -1,26 +1,4 @@
 {
-  "5439808080795220879-2612241704-9": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "d48",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-24T17:53:00.000Z",
-    "loggedDelay": 0
-  },
-  "-8483210532685931151-2612241805-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 4,
-    "messages": "d43",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-24T17:05:00.000Z",
-    "loggedDelay": 0
-  },
   "-8253571500114866383-2612241905-1": {
     "status": "planmäßig",
     "clt": "",
@@ -1103,7 +1081,7 @@
     "status": "planmäßig",
     "clt": "",
     "delay": 4,
-    "messages": "d48",
+    "messages": "d48;f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -1113,7 +1091,7 @@
   "5866365720309048992-2612271708-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 19,
+    "delay": 18,
     "messages": "d45;d48;f2000",
     "terminus": "",
     "before": "",
@@ -1124,7 +1102,7 @@
   "5439808080795220879-2612271704-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": 2,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -1135,7 +1113,7 @@
   "-8483210532685931151-2612271805-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 10,
+    "delay": 11,
     "messages": "d48",
     "terminus": "",
     "before": "",
@@ -1157,8 +1135,8 @@
   "-7362465470850527599-2612271908-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
-    "messages": "",
+    "delay": 3,
+    "messages": "d21;f2000",
     "terminus": "",
     "before": "",
     "after": "",
@@ -1339,6 +1317,17 @@
     "before": "",
     "after": "",
     "plannedTime": "2026-12-28T10:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "83079419740237979-2612281104-9": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2026-12-28T11:53:00.000Z",
     "loggedDelay": 0
   }
 }
