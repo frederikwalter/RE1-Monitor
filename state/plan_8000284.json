@@ -89,19 +89,6 @@
     "26123008": true
   },
   "stops": {
-    "1569485389179239909-2612261304-9": {
-      "tl": {
-        "c": "RE",
-        "n": "4016",
-        "t": "p"
-      },
-      "ar": {
-        "pt": "2612261453",
-        "pp": "15",
-        "l": "RE1",
-        "ppth": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)"
-      }
-    },
     "1073334805888498002-2612261505-1": {
       "tl": {
         "c": "RE",
