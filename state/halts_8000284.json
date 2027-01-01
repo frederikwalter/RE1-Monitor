@@ -1,15 +1,4 @@
 {
-  "-1734804500819434690-2612292305-1": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 11,
-    "messages": "d48",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-29T22:05:00.000Z",
-    "loggedDelay": 10
-  },
   "4261737417841218390-2612292304-9": {
     "status": "planmäßig",
     "clt": "",
@@ -1058,7 +1047,7 @@
   "-1734804500819434690-2701012305-1": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 1,
+    "delay": 0,
     "messages": "f0",
     "terminus": "",
     "before": "",
@@ -1069,7 +1058,7 @@
   "4261737417841218390-2701012304-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": -1,
+    "delay": 0,
     "messages": "d36;f2000",
     "terminus": "",
     "before": "München Hbf|Petershausen(Obb)|Pfaffenhofen(Ilm)|Rohrbach(Ilm)|Ingolstadt Hbf|Ingolstadt Nord|Kinding(Altmühltal)|Allersberg(Rothsee)",
@@ -1306,6 +1295,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2027-01-02T15:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "2876387611325759240-2701021705-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2027-01-02T16:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "5866365720309048992-2701021708-5": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2027-01-02T16:53:00.000Z",
     "loggedDelay": 0
   }
 }
