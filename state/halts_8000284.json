@@ -1058,19 +1058,19 @@
   "-6365333050782200617-2701020904-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 8,
-    "messages": "d47",
+    "delay": 45,
+    "messages": "d35;d47",
     "terminus": "",
     "before": "",
     "after": "",
     "plannedTime": "2027-01-02T09:53:00.000Z",
-    "loggedDelay": 8
+    "loggedDelay": 45
   },
   "2180632807117550704-2701021005-1": {
     "status": "planmäßig",
     "clt": "",
     "delay": 0,
-    "messages": "",
+    "messages": "f2000",
     "terminus": "",
     "before": "",
     "after": "",
