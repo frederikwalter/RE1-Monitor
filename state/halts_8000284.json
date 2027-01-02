@@ -1,15 +1,4 @@
 {
-  "1569485389179239909-2612301304-9": {
-    "status": "planmäßig",
-    "clt": "",
-    "delay": 0,
-    "messages": "f2000",
-    "terminus": "",
-    "before": "",
-    "after": "",
-    "plannedTime": "2026-12-30T13:53:00.000Z",
-    "loggedDelay": 0
-  },
   "1073334805888498002-2612301505-1": {
     "status": "planmäßig",
     "clt": "",
@@ -1102,7 +1091,7 @@
   "1569485389179239909-2701021304-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": -1,
+    "delay": 0,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -1135,7 +1124,7 @@
   "3295978901411191305-2701021508-5": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": -1,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -1146,7 +1135,7 @@
   "8571379389842677519-2701021504-9": {
     "status": "planmäßig",
     "clt": "",
-    "delay": 0,
+    "delay": -1,
     "messages": "",
     "terminus": "",
     "before": "",
@@ -1339,6 +1328,28 @@
     "before": "",
     "after": "",
     "plannedTime": "2027-01-03T06:05:00.000Z",
+    "loggedDelay": 0
+  },
+  "206714484708172770-2701030803-1": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2027-01-03T07:03:00.000Z",
+    "loggedDelay": 0
+  },
+  "3128381161323646090-2701030808-5": {
+    "status": "planmäßig",
+    "clt": "",
+    "delay": 0,
+    "messages": "",
+    "terminus": "",
+    "before": "",
+    "after": "",
+    "plannedTime": "2027-01-03T07:53:00.000Z",
     "loggedDelay": 0
   }
 }
